@@ -46,7 +46,7 @@ For each test, record how often it fails, or passes, and if it failed or passed 
 Title:  Sorting results.
 Priority: 2
 Units (Story Points): 5
- UI allows user to sort by a couple options such as how many times a test has previously failed or passed.
+User may sort by a couple of options such as how many times a test has previously passed or failed.
 
 8:
 Title: Add new tests to report
@@ -132,4 +132,3 @@ Task D: Make Buttons
 Design the xml objects, place them appropriately, make them animate when pressed
 Task E: Make Buttons work.
 Get xml to do stuff when buttons are pressed/clicked
-
