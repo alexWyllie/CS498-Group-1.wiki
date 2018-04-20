@@ -1,3 +1,3 @@
 Welcome to the CS498-Group-1 wiki!
 
-There is nothing else here yet!
+Progress is tracked via Issues and Milestones.
